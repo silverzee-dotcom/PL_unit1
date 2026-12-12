@@ -1,2 +1,2 @@
-# PL_SEM1 (unit 1-5)
+# PL_SEM1
 basics of class and objects (#oops)
